@@ -213,6 +213,10 @@ AddEventHandler('playerDropped', function ()
     locations[source] = nil
 end)
 
+AddEventHandler('QBCore:Server:OnPlayerUnload', function(source)
+    locations[source] = nil
+end)
+
 --- Checks if location is in done table
 --- @param doneLocations table
 --- @param current number
