@@ -79,6 +79,19 @@ local function removeElements()
     currentZones = {}
 end
 
+local function clearRoute()
+    stopCarryingBox()
+    if currentLocation.zoneCombo then currentLocation.zoneCombo:remove() end
+    currentLocation = {}
+    returningToStation = false
+
+    if DoesBlipExist(currentBlip) then
+        RemoveBlip(currentBlip)
+        ClearAllBlipRoutes()
+        currentBlip = 0
+    end
+end
+
 local function getPaid()
     TriggerServerEvent('qbx_truckerjob:server:getPaid')
 
@@ -101,16 +114,11 @@ local function returnVehicle()
     DeleteVehicle(cache.vehicle)
     TriggerServerEvent('qbx_truckerjob:server:returnVehicle')
 
-    if DoesBlipExist(currentBlip) then
-        RemoveBlip(currentBlip)
-        ClearAllBlipRoutes()
-        currentBlip = 0
-    end
-
-    if not returningToStation and not next(currentLocation) then return end
+    local hadRoute = returningToStation or next(currentLocation)
+    clearRoute()
+    if not hadRoute then return end
 
     ClearAllBlipRoutes()
-    returningToStation = false
     exports.qbx_core:Notify(locale('mission.job_completed'), 'success')
 end
 
@@ -309,7 +317,8 @@ local function getInTrunk()
         return exports.qbx_core:Notify(locale('error.too_far_from_trunk'), 'error')
     end
 
-    if lib.progressCircle({
+    local location = currentLocation
+    local isDone = lib.progressCircle({
         duration = 2000,
         position = 'bottom',
         useWhileDead = false,
@@ -324,7 +333,10 @@ local function getInTrunk()
             dict = 'anim@gangops@facility@servers@',
             clip = 'hotwire'
         },
-    }) then
+    })
+    if location ~= currentLocation then return end
+
+    if isDone then
         if not startCarryingBox() then return exports.qbx_core:Notify(locale('error.cancelled'), 'error') end
         exports.qbx_core:Notify(locale('info.deliver_to_store'), 'info')
     else
@@ -333,7 +345,8 @@ local function getInTrunk()
 end
 
 local function deliver()
-    if lib.progressCircle({
+    local location = currentLocation
+    local isDone = lib.progressCircle({
         duration = 3000,
         position = 'bottom',
         useWhileDead = false,
@@ -348,7 +361,10 @@ local function deliver()
             dict = 'anim@gangops@facility@servers@',
             clip = 'hotwire'
         },
-    }) then
+    })
+    if location ~= currentLocation then return end
+
+    if isDone then
         stopCarryingBox()
         ClearPedTasks(cache.ped)
         currentLocation.currentCount += 1
@@ -456,11 +472,8 @@ end
 -- Events
 
 local function setInitState()
-    stopCarryingBox()
+    clearRoute()
     removeElements()
-    currentLocation = {}
-    currentBlip = 0
-    hasBox = false
 end
 
 AddEventHandler('onResourceStart', function(resource)
@@ -480,14 +493,15 @@ RegisterNetEvent('QBCore:Client:OnPlayerUnload', function()
 end)
 
 RegisterNetEvent('QBCore:Client:OnJobUpdate', function()
-    stopCarryingBox()
-    removeElements()
-
-    if next(currentLocation) and currentLocation.zoneCombo then
-        currentLocation.zoneCombo:remove()
-    end
-
+    setInitState()
     createElements()
+end)
+
+RegisterNetEvent('qbx_core:client:onGroupUpdate', function(groupName, grade)
+    if groupName ~= 'trucker' or grade then return end
+
+    Wait(1000) -- SetJob removes the old grade first and adds the new one right after
+    if QBX.PlayerData.job?.name ~= 'trucker' then setInitState() end
 end)
 
 AddEventHandler('onResourceStop', function(resource)
