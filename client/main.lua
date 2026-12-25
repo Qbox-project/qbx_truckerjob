@@ -141,7 +141,7 @@ local function createMainTarget()
         coords = location.coords,
         size = location.size,
         rotation = location.rotation,
-        debug = debug,
+        debug = location.debug,
         options = {
             {
                 name = location.label,
