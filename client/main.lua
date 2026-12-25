@@ -370,6 +370,9 @@ local function deliver()
 end
 
 local function getNewLocation(locationIndex, drop)
+    if currentLocation.zoneCombo then currentLocation.zoneCombo:remove() end
+    if DoesBlipExist(currentBlip) then RemoveBlip(currentBlip) end
+
     local location = sharedConfig.locations.stores[locationIndex]
     currentLocation = { dropCount = drop, currentCount = 0 }
 
