@@ -1,6 +1,7 @@
 {
     "error": {
         "no_deposit": "DKK%s depositum krævet",
+        "already_rented": "Aflever dit lejede køretøj først",
         "cancelled": "Annulleret",
         "vehicle_not_correct": "Dette er ikke et erhvervskøretøj!",
         "no_driver": "Du skal være chaufføren for at gøre dette",

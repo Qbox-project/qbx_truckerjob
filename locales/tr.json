@@ -1,6 +1,7 @@
 {
   "error": {
     "no_deposit": "$%s depozito gerekli",
+    "already_rented": "Önce kiraladığın aracı iade et",
     "cancelled": "İptal edildi",
     "vehicle_not_correct": "Bu ticari bir araç değil!",
     "no_driver": "Bunu yapmak için sürücü olmalısın",

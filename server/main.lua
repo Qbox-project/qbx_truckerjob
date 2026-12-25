@@ -39,6 +39,20 @@ local function isNear(source, coords, maxDistance)
     return ped ~= 0 and #(GetEntityCoords(ped) - coords) <= maxDistance
 end
 
+---@param rental table
+---@return integer?
+local function getRentalVehicle(rental)
+    local vehicle = NetworkGetEntityFromNetworkId(rental.netId)
+    -- network ids and handles are both reused, but not as the same pair
+    if vehicle == rental.vehicle and DoesEntityExist(vehicle) then return vehicle end
+end
+
+---@param vehicle integer
+local function isWreck(vehicle)
+    -- below 0 the engine or the fuel tank burns, and the value stops there once no player is near
+    return GetVehicleEngineHealth(vehicle) < 0 or GetVehiclePetrolTankHealth(vehicle) < 0
+end
+
 RegisterNetEvent('qbx_truckerjob:server:returnVehicle', function ()
     local player = getPlayer(source)
 
@@ -66,8 +80,20 @@ RegisterNetEvent('qbx_truckerjob:server:doBail', function(veh)
     if not player then return end
 
     local citizenid = player.PlayerData.citizenid
-    if not clientConfig.vehicles[veh] or bail[citizenid] then return end
+    if not clientConfig.vehicles[veh] then return end
     if not isNear(source, sharedConfig.locations.vehicle.coords, 8.0) then return end
+
+    local rental = rentals[citizenid]
+    if rental and not rental.spawned then
+        -- the deposit is paid already, only the vehicle is missing
+        rental.model = veh
+        TriggerClientEvent('qbx_truckerjob:client:spawnVehicle', player.PlayerData.source, veh)
+        return
+    end
+    local lastVehicle = rental and getRentalVehicle(rental)
+    if lastVehicle and not isWreck(lastVehicle) then
+        return notify(player, locale('error.already_rented'), 'error')
+    end
 
     local now = GetGameTimer()
     if antiAbuse[citizenid] and now - antiAbuse[citizenid] < config.spawnBreakTime then
@@ -88,9 +114,11 @@ RegisterNetEvent('qbx_truckerjob:server:doBail', function(veh)
         notify(player, locale('success.paid_with_cash', config.bailPrice), 'success')
     end
 
+    if lastVehicle then DeleteEntity(lastVehicle) end
     bail[citizenid] = config.bailPrice
     antiAbuse[citizenid] = now
     rentals[citizenid] = {model = veh}
+    locations[source] = nil
     TriggerClientEvent('qbx_truckerjob:client:spawnVehicle', player.PlayerData.source, veh)
 end)
 
@@ -168,6 +196,7 @@ lib.callback.register('qbx_truckerjob:server:spawnVehicle', function(source, mod
 
     rental.spawned = true
     rental.netId = netId
+    rental.vehicle = veh
 
     lib.print.debug('spawn vehicle with plate: ', GetVehicleNumberPlateText(veh))
     TriggerClientEvent('vehiclekeys:client:SetOwner', source, plate)
