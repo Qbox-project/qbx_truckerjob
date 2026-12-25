@@ -72,6 +72,7 @@ local function removeElements()
         if type(zone) == 'number' then
             exports.ox_target:removeZone(zone)
         else
+            if zone.onExit then zone:onExit() end
             zone:remove()
         end
     end
@@ -259,7 +260,7 @@ local function createVehicleZone()
                 isChangeTextAllowed = false
                 CreateThread(function()
                     Wait(1000)
-                    if not innerZone:contains(GetEntityCoords(cache.ped)) then return end
+                    if QBX.PlayerData.job?.name ~= 'trucker' or not innerZone:contains(GetEntityCoords(cache.ped)) then return end
                     lib.showTextUI(locale(cache.vehicle and 'info.store_vehicle' or 'info.vehicles'))
                 end)
             end
