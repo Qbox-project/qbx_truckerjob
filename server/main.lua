@@ -53,6 +53,11 @@ local function isWreck(vehicle)
     return GetVehicleEngineHealth(vehicle) < 0 or GetVehiclePetrolTankHealth(vehicle) < 0
 end
 
+---@param vehicle integer
+local function isAbandoned(vehicle)
+    return GetPedInVehicleSeat(vehicle, -1) == 0 and #(GetEntityCoords(vehicle) - sharedConfig.locations.vehicle.coords) > 50.0
+end
+
 RegisterNetEvent('qbx_truckerjob:server:returnVehicle', function ()
     local player = getPlayer(source)
 
@@ -91,7 +96,7 @@ RegisterNetEvent('qbx_truckerjob:server:doBail', function(veh)
         return
     end
     local lastVehicle = rental and getRentalVehicle(rental)
-    if lastVehicle and not isWreck(lastVehicle) then
+    if lastVehicle and not isWreck(lastVehicle) and not isAbandoned(lastVehicle) then
         return notify(player, locale('error.already_rented'), 'error')
     end
 
