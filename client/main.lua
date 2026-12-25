@@ -69,7 +69,11 @@ local function removeElements()
     end
 
     for _, zone in ipairs(currentZones) do
-        zone:remove()
+        if type(zone) == 'number' then
+            exports.ox_target:removeZone(zone)
+        else
+            zone:remove()
+        end
     end
 
     currentZones = {}
