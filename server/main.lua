@@ -70,8 +70,8 @@ RegisterNetEvent('qbx_truckerjob:server:returnVehicle', function ()
         player.Functions.AddMoney('cash', bail[citizenid], 'trucker-bail-paid')
         bail[citizenid] = nil
         local rental = rentals[citizenid]
-        local vehicle = rental and rental.netId and NetworkGetEntityFromNetworkId(rental.netId)
-        if vehicle and DoesEntityExist(vehicle) then DeleteEntity(vehicle) end
+        local vehicle = rental and rental.spawned and getRentalVehicle(rental)
+        if vehicle then DeleteEntity(vehicle) end
         rentals[citizenid] = nil
         locations[source] = nil
 
@@ -266,8 +266,8 @@ lib.callback.register('qbx_truckerjob:server:getNewTask', function(source, init)
     local currentStore = sharedConfig.locations.stores[route.current]
     if not isNear(source, currentStore.coords.xyz, 15.0) then return nil, 0 end
 
-    local rentalVehicle = rental.netId and NetworkGetEntityFromNetworkId(rental.netId)
-    if not rentalVehicle or not DoesEntityExist(rentalVehicle) then return nil, 0 end
+    local rentalVehicle = getRentalVehicle(rental)
+    if not rentalVehicle then return nil, 0 end
     if #(GetEntityCoords(GetPlayerPed(source)) - GetEntityCoords(rentalVehicle)) > 60.0 then return nil, 0 end
 
     drops[citizenid] = (drops[citizenid] or 0) + 1
