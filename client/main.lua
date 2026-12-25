@@ -259,6 +259,7 @@ local function createVehicleZone()
                 isChangeTextAllowed = false
                 CreateThread(function()
                     Wait(1000)
+                    if not innerZone:contains(GetEntityCoords(cache.ped)) then return end
                     lib.showTextUI(locale(cache.vehicle and 'info.store_vehicle' or 'info.vehicles'))
                 end)
             end
