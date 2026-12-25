@@ -11,7 +11,8 @@
         "get_out_vehicle": "Precisas de sair do veículo para realizar esta ação",
         "too_far_from_trunk": "Precisas de apanhar as caixas do porta-malas do teu veículo",
         "too_far_from_delivery": "Precisas de estar mais perto do ponto de entrega",
-        "too_many_rents": "Alugaste um carro recentemente, volta daqui a uns minutos"
+        "too_many_rents": "Alugaste um carro recentemente, volta daqui a uns minutos",
+        "spawn_failed": "O veículo não chegou. Tenta novamente, o depósito já está pago"
     },
     "success": {
         "paid_with_cash": "Depósito de $%s pago em dinheiro",

@@ -192,10 +192,13 @@ lib.callback.register('qbx_truckerjob:server:spawnVehicle', function(source, mod
     })
 
     rental.spawning = nil
-    if not success or not netId or netId == 0 then return end
-    if not veh or veh == 0 then return end
     local currentPlayer = exports.qbx_core:GetPlayer(source)
-    if rentals[citizenid] ~= rental or not currentPlayer or currentPlayer.PlayerData.citizenid ~= citizenid then
+    local isWaiting = rentals[citizenid] == rental and currentPlayer and currentPlayer.PlayerData.citizenid == citizenid
+    if not success or not netId or netId == 0 or not veh or veh == 0 then
+        if isWaiting then notify(currentPlayer, locale('error.spawn_failed'), 'error') end
+        return
+    end
+    if not isWaiting then
         DeleteEntity(veh)
         return
     end

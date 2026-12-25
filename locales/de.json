@@ -11,7 +11,8 @@
         "get_out_vehicle": "Du musst aus dem Fahrzeug aussteigen, um diese Aktion auszuführen",
         "too_far_from_trunk": "Du musst die Kisten aus dem Kofferraum deines Fahrzeugs holen",
         "too_far_from_delivery": "Du musst näher am Lieferpunkt sein",
-        "too_many_rents": "Du hast kürzlich ein Auto gemietet, komm in ein paar Minuten zurück"
+        "too_many_rents": "Du hast kürzlich ein Auto gemietet, komm in ein paar Minuten zurück",
+        "spawn_failed": "Das Fahrzeug ist nicht angekommen. Versuche es erneut, die Kaution ist schon bezahlt"
     },
     "success": {
         "paid_with_cash": "$%s Kaution bar bezahlt",

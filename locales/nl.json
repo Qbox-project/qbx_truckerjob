@@ -11,7 +11,8 @@
         "get_out_vehicle": "Je moet uit het voertuig stappen om deze actie uit te voeren",
         "too_far_from_trunk": "Je moet de dozen uit de kofferbak van je voertuig pakken",
         "too_far_from_delivery": "Je moet dichter bij het afleverpunt zijn",
-        "too_many_rents": "Je hebt onlangs een voertuig gehuurd. Kom over een paar minuten terug"
+        "too_many_rents": "Je hebt onlangs een voertuig gehuurd. Kom over een paar minuten terug",
+        "spawn_failed": "Het voertuig is niet aangekomen. Probeer het opnieuw, de aanbetaling is al betaald"
     },
     "success": {
         "paid_with_cash": "$%s aanbetaling contant betaald",

@@ -11,7 +11,8 @@
         "get_out_vehicle": "Debes bajarte del vehículo para realizar esta acción",
         "too_far_from_trunk": "Debes coger las cajas desde el maletero de tu vehículo",
         "too_far_from_delivery": "Tienes que estar más cerca del punto de entrega",
-        "too_many_rents": "Has alquilado un vehículo recientemente, vuelve en unos minutos"
+        "too_many_rents": "Has alquilado un vehículo recientemente, vuelve en unos minutos",
+        "spawn_failed": "El vehículo no ha llegado. Inténtalo de nuevo, el depósito ya está pagado"
     },
     "success": {
         "paid_with_cash": "Depósito de $%s pagado en efectivo",

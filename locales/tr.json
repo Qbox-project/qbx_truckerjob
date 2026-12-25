@@ -11,7 +11,8 @@
     "get_out_vehicle": "Bu işlemi yapmak için araçtan inmelisin",
     "too_far_from_trunk": "Kutuları aracının bagajından almalısın",
     "too_far_from_delivery": "Teslimat noktasına daha yakın olmalısın",
-    "too_many_rents": "Yakın zamanda bir araç kiraladın, birkaç dakika sonra tekrar gel"
+    "too_many_rents": "Yakın zamanda bir araç kiraladın, birkaç dakika sonra tekrar gel",
+    "spawn_failed": "Araç gelmedi. Tekrar dene, depozito zaten ödendi"
   },
   "success": {
     "paid_with_cash": "$%s depozito nakit ödendi",

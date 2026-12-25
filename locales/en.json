@@ -11,7 +11,8 @@
         "get_out_vehicle": "You need to step out of the vehicle to perform this action",
         "too_far_from_trunk": "You need to grab the boxes from the trunk of your vehicle",
         "too_far_from_delivery": "You need to be closer to the delivery point",
-        "too_many_rents": "You recently rented a car, come back in a few minutes"
+        "too_many_rents": "You recently rented a car, come back in a few minutes",
+        "spawn_failed": "The vehicle did not arrive. Try again, the deposit is already paid"
     },
     "success": {
         "paid_with_cash": "$%s deposit paid with cash",
