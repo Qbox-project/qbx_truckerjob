@@ -25,7 +25,8 @@ local function getPlayer(source)
     if not player then return end
 
     if player.PlayerData.job.name ~= 'trucker' then
-        return DropPlayer(source, locale('exploit_attempt'))
+        notify(player, locale('error.not_trucker'), 'error')
+        return
     end
 
     return player

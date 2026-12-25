@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s aanbetaling vereist",
         "already_rented": "Breng eerst je gehuurde voertuig terug",
+        "not_trucker": "Je werkt niet als vrachtwagenchauffeur",
         "cancelled": "Geannuleerd",
         "vehicle_not_correct": "Dit is geen bedrijfsvoertuig!",
         "no_driver": "Hiervoor moet je de bestuurder zijn",

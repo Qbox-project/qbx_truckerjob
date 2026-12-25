@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "Wymagana kaucja w wysokości %s$",
         "already_rented": "Najpierw zwróć wynajęty pojazd",
+        "not_trucker": "Nie pracujesz jako kierowca ciężarówki",
         "cancelled": "Anulowano",
         "vehicle_not_correct": "To nie jest pojazd służbowy!",
         "no_driver": "Musisz być kierowcą, aby to zrobić",

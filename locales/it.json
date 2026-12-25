@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s Deposito richiesto",
         "already_rented": "Restituisci prima il veicolo noleggiato",
+        "not_trucker": "Non lavori come camionista",
         "cancelled": "Cancellato",
         "vehicle_not_correct": "Questo non è un veicolo commerciale!",
         "no_driver": "Per poterlo fare, devi essere il guidatore",

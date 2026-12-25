@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s deposit required",
         "already_rented": "Return your rented vehicle first",
+        "not_trucker": "You do not work as a trucker",
         "cancelled": "Cancelled",
         "vehicle_not_correct": "This is not a commercial vehicle!",
         "no_driver": "You must be the driver to do this",

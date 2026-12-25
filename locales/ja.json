@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s のデポジットが必要です",
         "already_rented": "先にレンタル車両を返却してください",
+        "not_trucker": "あなたはトラック運転手として働いていません",
         "cancelled": "キャンセルされました",
         "vehicle_not_correct": "これは商業用車両ではありません！",
         "no_driver": "この操作を行うにはドライバーである必要があります",
