@@ -11,6 +11,7 @@
         "get_out_vehicle": "Musisz wyjść z pojazdu, aby wykonać tę czynność",
         "too_far_from_trunk": "Musisz zabrać pudełka z bagażnika swojego pojazdu",
         "too_many_rents": "Niedawno wynająłeś pojazd, wróć za kilka minut",
+        "spawn_failed": "Pojazd nie dotarł. Spróbuj ponownie, kaucja jest już opłacona",
         "too_far_from_delivery": "Musisz być bliżej punktu dostawy"
     },
     "success": {

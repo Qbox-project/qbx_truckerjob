@@ -11,7 +11,8 @@
         "get_out_vehicle": "Devi scendere dal veicolo per poter fare quest'azione",
         "too_far_from_trunk": "Devi prendere i pacchi dal baule del tuo veicolo",
         "too_far_from_delivery": "Devi essere più vicino all'indirizzo della spedizione",
-        "too_many_rents": "Hai da poco noleggiato una macchina, torna tra poco"
+        "too_many_rents": "Hai da poco noleggiato una macchina, torna tra poco",
+        "spawn_failed": "Il veicolo non è arrivato. Riprova, il deposito è già pagato"
     },
     "success": {
         "paid_with_cash": "$%s deposito pagato in contanti",

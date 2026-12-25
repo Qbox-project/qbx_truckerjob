@@ -11,7 +11,8 @@
         "get_out_vehicle": "Du skal stige ud af køretøjet for at udføre denne handling",
         "too_far_from_trunk": "Du skal tage kasserne fra bagagerummet på dit køretøj",
         "too_far_from_delivery": "Du skal være tættere på leveringsstedet",
-        "too_many_rents": "Du har for nylig lejet en bil, kom tilbage om et par minutter"
+        "too_many_rents": "Du har for nylig lejet en bil, kom tilbage om et par minutter",
+        "spawn_failed": "Køretøjet kom ikke. Prøv igen, depositummet er allerede betalt"
     },
     "success": {
         "paid_with_cash": "DKK%s depositum betalt kontant",

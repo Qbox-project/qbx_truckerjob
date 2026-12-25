@@ -11,6 +11,7 @@
         "get_out_vehicle": "Vous devez sortir du véhicule",
         "too_far_from_trunk": "Vous devez prendre les boites dans le coffre du véhicule",
         "too_many_rents": "Vous avez loué un véhicule récemment, revenez dans quelques minutes",
+        "spawn_failed": "Le véhicule n'est pas arrivé. Réessayez, le dépôt est déjà payé",
         "too_far_from_delivery": "Vous être trop loin du point de livraison"
     },
     "success": {
