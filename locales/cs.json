@@ -35,9 +35,9 @@
         "job_completed": "Dokončil(a) jste svou trasu, prosím, vyberte si svůj plat"
     },
     "info": {
-        "pickup_paycheck": "[E] - Pick up paycheck",
-        "store_vehicle": "[E] - Store the Vehicle",
-        "vehicles": "[E] - Vehicles",
-        "deliver_to_store": "Deliver the box to the store"
+        "pickup_paycheck": "[E] - Vyzvednout výplatu",
+        "store_vehicle": "[E] - Uložit vozidlo",
+        "vehicles": "[E] - Vozidla",
+        "deliver_to_store": "Doručte krabici do obchodu"
     }
 }

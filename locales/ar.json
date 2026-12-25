@@ -31,13 +31,13 @@
         "deliver_box": "توصيل صندوق السلع",
         "another_box": "تم توصيل الصندوق قم بأخذ صندوق آخر",
         "goto_next_point": "تم توصيل السلع اتجه للنقطة الموالية",
-        "return_to_station": "You Have Delivered All Products, Return to Station",
-        "job_completed": "You Have Completed Your Route, Please Collect Your Pay Cheque"
+        "return_to_station": "لقد قمت بتوصيل جميع السلع. عد إلى المحطة",
+        "job_completed": "لقد أكملت مسارك. يرجى استلام راتبك"
     },
     "info": {
-        "pickup_paycheck": "[E] - Pick up paycheck",
-        "store_vehicle": "[E] - Store the Vehicle",
-        "vehicles": "[E] - Vehicles",
-        "deliver_to_store": "Deliver the box to the store"
+        "pickup_paycheck": "[E] - استلام الراتب",
+        "store_vehicle": "[E] - تخزين السيارة",
+        "vehicles": "[E] - السيارات",
+        "deliver_to_store": "أوصل الصندوق إلى المتجر"
     }
 }

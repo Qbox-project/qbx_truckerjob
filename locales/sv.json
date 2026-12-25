@@ -7,12 +7,12 @@
         "vehicle_not_correct": "Detta är inte ett kommersiellt fordon!",
         "no_driver": "Du måste vara föraren för att göra det här..",
         "no_work_done": "Du har inte gjort något arbete än..",
-        "backdoors_not_open": "The backdoors of the vehicle aren\"t open",
-        "get_out_vehicle": "You need to step out of the vehicle to perform this action",
-        "too_far_from_trunk": "You need to grab the boxes from the trunk of your vehicle",
+        "backdoors_not_open": "Fordonets bakdörrar är inte öppna",
+        "get_out_vehicle": "Du måste kliva ur fordonet för att göra det här",
+        "too_far_from_trunk": "Du måste ta lådorna från bagageutrymmet i ditt fordon",
         "too_many_rents": "Du hyrde nyligen ett fordon, kom tillbaka om några minuter",
         "spawn_failed": "Fordonet kom inte. Försök igen, depositionen är redan betald",
-        "too_far_from_delivery": "You need to be closer to the delivery point"
+        "too_far_from_delivery": "Du måste vara närmare leveransplatsen"
     },
     "success": {
         "paid_with_cash": "$%s Deposition betalad med kontanter",
@@ -31,13 +31,13 @@
         "deliver_box": "Leverera",
         "another_box": "Ta en till låda",
         "goto_next_point": "Du har levererat alla lådor, åk till nästa ställe",
-        "return_to_station": "You Have Delivered All Products, Return to Station",
-        "job_completed": "You Have Completed Your Route, Please Collect Your Pay Cheque"
+        "return_to_station": "Du har levererat alla varor. Åk tillbaka till stationen",
+        "job_completed": "Du har slutfört din rutt. Hämta din lön"
     },
     "info": {
-        "pickup_paycheck": "[E] - Pick up paycheck",
-        "store_vehicle": "[E] - Store the Vehicle",
-        "vehicles": "[E] - Vehicles",
-        "deliver_to_store": "Deliver the box to the store"
+        "pickup_paycheck": "[E] - Hämta lönen",
+        "store_vehicle": "[E] - Lämna tillbaka fordonet",
+        "vehicles": "[E] - Fordon",
+        "deliver_to_store": "Leverera lådan till butiken"
     }
 }
