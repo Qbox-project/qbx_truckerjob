@@ -10,6 +10,7 @@
         "backdoors_not_open": "Zadní dveře vozidla nejsou otevřené",
         "get_out_vehicle": "Musíte vystoupit z vozidla, abyste mohl(a) provést tuto akci",
         "too_far_from_trunk": "Musíte vzít krabice z kufru vozidla",
+        "too_many_rents": "Nedávno jste si pronajali vozidlo, vraťte se za pár minut",
         "too_far_from_delivery": "Musíte být blíže k místu doručení"
     },
     "success": {
