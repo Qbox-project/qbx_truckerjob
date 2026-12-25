@@ -487,6 +487,8 @@ RegisterNetEvent('QBCore:Client:OnPlayerUnload', function()
 end)
 
 RegisterNetEvent('QBCore:Client:OnJobUpdate', function()
+    if QBX.PlayerData.job.name == 'trucker' and next(currentZones) then return end
+
     setInitState()
     createElements()
 end)
