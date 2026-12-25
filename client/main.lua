@@ -423,7 +423,7 @@ local function getNewLocation(locationIndex, drop)
                 elseif #(GetEntityCoords(cache.ped) - location.coords) < 5 then
                     if deliver() then
                         local newLocation, newDrop = lib.callback.await('qbx_truckerjob:server:getNewTask', false)
-                        if not newLocation or QBX.PlayerData.job.name ~= 'trucker' then return
+                        if not newLocation or QBX.PlayerData.job?.name ~= 'trucker' then return
                         elseif newLocation == 0 then
                             exports.qbx_core:Notify(locale('mission.return_to_station'), 'info')
                             returnToStation()
@@ -460,7 +460,7 @@ local function createElement(location, sprinteId)
 end
 
 local function createElements()
-    if QBX.PlayerData.job.name ~= 'trucker' then return end
+    if QBX.PlayerData.job?.name ~= 'trucker' then return end
 
     truckVehBlip = createElement(sharedConfig.locations.vehicle, 326)
     truckerBlip = createElement(sharedConfig.locations.main, 479)
