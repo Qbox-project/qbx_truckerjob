@@ -1,6 +1,7 @@
 {
     "error": {
         "no_deposit": "$%s Kaution erforderlich",
+        "already_rented": "Gib zuerst dein gemietetes Fahrzeug zurück",
         "cancelled": "Abgebrochen",
         "vehicle_not_correct": "Dies ist kein Nutzfahrzeug!",
         "no_driver": "Du musst der Fahrer sein, um dies zu tun",

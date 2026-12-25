@@ -1,6 +1,7 @@
 {
     "error": {
         "no_deposit": "Depósito de $%s necessário",
+        "already_rented": "Devolve primeiro o veículo alugado",
         "cancelled": "Cancelado",
         "vehicle_not_correct": "Este não é um veículo comercial!",
         "no_driver": "Tens de ser o condutor para fazer isto",
