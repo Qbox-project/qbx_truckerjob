@@ -159,7 +159,7 @@ RegisterNetEvent('qbx_truckerjob:server:getPaid', function()
     local payment = price - taxAmount
     player.Functions.AddJobReputation(playerDrops)
     drops[citizenid] = nil
-    locations[source] = nil
+    if locations[source] and not locations[source].current then locations[source] = nil end
 
     player.Functions.AddMoney('bank', payment, 'trucker-salary')
     notify(player, locale('success.you_earned', payment), 'success')

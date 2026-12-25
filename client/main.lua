@@ -94,12 +94,6 @@ end
 
 local function getPaid()
     TriggerServerEvent('qbx_truckerjob:server:getPaid')
-
-    if DoesBlipExist(currentBlip) then
-        RemoveBlip(currentBlip)
-        ClearAllBlipRoutes()
-        currentBlip = 0
-    end
 end
 
 local function returnVehicle()
