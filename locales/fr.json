@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s dépôt requis",
         "already_rented": "Rendez d'abord votre véhicule de location",
+        "not_trucker": "Vous ne travaillez pas comme routier",
         "cancelled": "Annulé",
         "vehicle_not_correct": "Ce n\"est pas un véhicule Commercial!",
         "no_driver": "Vous devez être le conducteur du véhicule!",

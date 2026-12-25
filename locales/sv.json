@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "$%s Deposition krävs",
         "already_rented": "Lämna tillbaka ditt hyrda fordon först",
+        "not_trucker": "Du arbetar inte som lastbilschaufför",
         "cancelled": "Avbruten",
         "vehicle_not_correct": "Detta är inte ett kommersiellt fordon!",
         "no_driver": "Du måste vara föraren för att göra det här..",

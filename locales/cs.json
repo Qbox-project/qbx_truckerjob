@@ -2,6 +2,7 @@
     "error": {
         "no_deposit": "Je potřeba vklad $%s",
         "already_rented": "Nejprve vraťte pronajaté vozidlo",
+        "not_trucker": "Nepracujete jako řidič nákladního vozu",
         "cancelled": "Zrušeno",
         "vehicle_not_correct": "Toto není komerční vozidlo!",
         "no_driver": "Musíte být řidičem, abyste mohl(a) provést tuto akci..",
